@@ -2,24 +2,24 @@
 
 Repository: web-11; branch: part-0061.
 
-Sitemap main commit: `23abd030200bd5057a992aa2acf15e7bbfcbbc84`.
+Sitemap main commit: `f247a0e32127e7cf59210dde9fd22e907bd650b2`.
 
 These counts describe this run. Previously successful pages are retained.
 
 | Metric | Value |
 |---|---:|
 | Assigned URLs | 1552 |
-| Processed | 1 |
-| Successful | 0 |
-| Failed | 1 |
-| Already successful / skipped | 1551 |
+| Processed | 1552 |
+| Successful | 1550 |
+| Failed | 2 |
+| Already successful / skipped | 0 |
 | Pages no longer in sitemap | 0 |
-| Successful pages in current sitemap | 1551 |
-| Started (UTC) | 2026-12-16T02:52:38.7798371Z |
-| Finished (UTC) | 2026-12-16T02:52:48.1767669Z |
-| Duration | 00:00:09.3969298 |
-| Download bytes | 32893 |
-| Upload bytes | 4393 |
+| Successful pages in current sitemap | 1550 |
+| Started (UTC) | 2026-12-17T11:10:25.2312810Z |
+| Finished (UTC) | 2026-12-17T11:17:58.5019597Z |
+| Duration | 00:07:33.2706787 |
+| Download bytes | 41576602 |
+| Upload bytes | 2013327 |
 
 Traffic counters cover the HTTP transport used for requests, including redirects and challenge requests; they exclude Git transfers.
 
@@ -27,11 +27,11 @@ Traffic counters cover the HTTP transport used for requests, including redirects
 
 | HTTP status / error category | Count |
 |---|---:|
-| HTTP 404 / HTTP 404 | 1 |
+| HTTP 404 / HTTP 404 | 2 |
 
 ## Most frequent error
 
-HTTP 404 / HTTP 404 — 1 requests.
+HTTP 404 / HTTP 404 — 2 requests.
 
 Example URL: <code>https://www.csfd.cz/seznamy/herci/?detail=16</code>
 
